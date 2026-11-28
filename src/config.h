@@ -3,10 +3,9 @@
 #include <Arduino.h>
 
 static constexpr const char* DEVICE_NAME = "orion-standalone-hvac";
-static constexpr const char* FIRMWARE_VERSION = "0.3.0-sensor-layer";
+static constexpr const char* FIRMWARE_VERSION = "0.4.0";
 
 static constexpr const char* AP_SSID = "Orion-HVAC-Setup";
-static constexpr const char* AP_PASSWORD = "orion12345";
 
 static const IPAddress AP_IP(192, 168, 4, 1);
 static const IPAddress AP_GATEWAY(192, 168, 4, 1);
