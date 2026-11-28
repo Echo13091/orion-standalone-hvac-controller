@@ -1,4 +1,6 @@
 #pragma once
 
-void setupWifiAp();
+void setupWifiAp(const char* password);
+void stopWifiAp();
+bool wifiApRunning();
 void handleWifi();

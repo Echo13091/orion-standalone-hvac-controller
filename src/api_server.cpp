@@ -29,6 +29,7 @@ static String statusJson() {
   ap["ssid"] = AP_SSID;
   ap["ip"] = WiFi.softAPIP().toString();
   ap["clients"] = WiFi.softAPgetStationNum();
+  ap["secured"] = true;
 
   JsonObject hvac = doc["hvac"].to<JsonObject>();
   hvac["ready"] = !startupSafetyActive();
